@@ -1,27 +1,19 @@
-# ⚡ E Electronics - Online Electronics Shopping Website
+# Voltify
 
-Welcome to **E Electronics**, a fully responsive and interactive online electronics shopping website built using **HTML**, **CSS**, and **JavaScript**. This project simulates a real-world e-commerce experience with a modern interface, product browsing, and shopping cart functionality — all without the use of heavy frameworks or a backend.
+An electronics shop page I built to practise layout and a shopping cart: a product grid, a product list loaded from a JSON file, a cart that adds and removes items, and a checkout page with an order summary.
 
----
+## Files
 
-## 🌟 Features
+- `index.html` — the shop page.
+- `checkout.html` — the order summary.
+- `JS/main.js` — products, cart and totals.
+- `products.json` — the product list.
+- `CSS/` and `img/` — styling and product images.
 
-- 🧭 **Responsive Layout** - Adapts beautifully to desktops, tablets, and mobile devices.
-- 🛒 **Shopping Cart System** - Add, remove, and manage products dynamically.
-- 🔍 **Product Filtering** - Browse items by categories through a dropdown menu.
-- 🖼️ **Image Sliders** - Featured banners and product sliders using Swiper.js.
-- 🛍️ **Multiple Product Sections** - Electronics, Hot Deals, Appliances, Mobiles, and more.
-- 💬 **Clean UI/UX Design** - User-friendly navigation with a sleek, attractive layout.
-- 📦 **Checkout Simulation** - Placeholder checkout functionality.
-- 🔐 **Login & Signup Buttons** - Designed for future authentication integration.
-- ⚡ **Lightweight** - Built without frameworks for faster performance.
+## Notes
 
----
+There is no backend. The cart lives in the browser, so an order is only a summary page, not a real order.
 
-## 🔧 Technologies Used
+## Running it
 
-- **HTML5** – Semantic page structure
-- **CSS3** – Styling and layout design
-- **JavaScript (Vanilla)** – Interactivity and functionality
-- **Swiper.js** – Responsive sliders for products and banners
-- **Font Awesome** – Icon library for a professional UI
+Open `index.html` in a browser.
